@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        "nefrob.vscode-just-syntax",
+        "dbaeumer.vscode-eslint",
+        "hashicorp.terraform",
+        "hashicorp.hcl"
+    ]
+}
