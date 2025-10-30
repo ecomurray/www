@@ -36,13 +36,13 @@ build:
 serve:
   {{vite}} serve
 
-# bust:
-#   aws cloudfront create-invalidation \
-#     --distribution-id E1ANJ1GCT0ZQ83 \
-#     --no-cli-pager \
-#     --paths '/*'
+bust:
+  aws cloudfront create-invalidation \
+    --distribution-id E1SR65N70LZ26C \
+    --no-cli-pager \
+    --paths '/*'
 
 deploy:
 	just build
 	just apply
-	# just bust
+	just bust
